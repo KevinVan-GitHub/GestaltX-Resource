@@ -1,0 +1,36 @@
+[github]
+repo = "huami1314/GestaltX"
+token = ""
+
+[source]
+name = "GestaltX"
+subtitle = "MobileGestalt 编辑器"
+description = "GestaltX 官方 Release IPA 自动订阅源"
+icon_url = "https://cdn.jsdelivr.net/gh/huami1314/GestaltX@main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+website = "https://github.com/huami1314/GestaltX"
+tint_color = "#111111"
+
+[app]
+name = "GestaltX"
+bundle_identifier = "com.huami.gestultx"
+developer_name = "huami1314"
+subtitle = "MobileGestalt 编辑器"
+description = "适用于 iPhone 和 iPad 的 MobileGestalt 编辑器。设备端功能主要面向 iOS / iPadOS 27.x，本地 plist 编辑等能力以官方说明为准。"
+icon_url = "https://cdn.jsdelivr.net/gh/huami1314/GestaltX@main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+category = "developer"
+min_os_version = "26.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "^GestaltX_[0-9]+(?:\\.[0-9]+)*\\.ipa$"
+max_versions = 1
+
+[news]
+enabled = true
+title_template = "{name} {version} - {date}"
+caption_template = "{name} {version} 已发布。"
+max_entries = 1
+
+[output]
+path = "source.json"

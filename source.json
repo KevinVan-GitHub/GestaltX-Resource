@@ -1,0 +1,42 @@
+{
+  "name": "GestaltX",
+  "subtitle": "MobileGestalt 编辑器",
+  "description": "GestaltX 官方 Release IPA 自动订阅源",
+  "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/GestaltX@main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+  "website": "https://github.com/huami1314/GestaltX",
+  "tintColor": "#111111",
+  "apps": [
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "MobileGestalt 编辑器",
+      "localizedDescription": "适用于 iPhone 和 iPad 的 MobileGestalt 编辑器。设备端功能主要面向 iOS / iPadOS 27.x，本地 plist 编辑等能力以官方说明为准。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/GestaltX@main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#111111",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.huami.gestultx",
+      "title": "GestaltX 1.2.4 - 22 Dec 2026",
+      "identifier": "GestaltX-release-v1.2.4",
+      "caption": "GestaltX 1.2.4 已发布。",
+      "date": "2026-12-22T17:32:00Z",
+      "tintColor": "#111111",
+      "notify": true,
+      "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.4"
+    }
+  ]
+}
